@@ -1,0 +1,27 @@
+<!DOCTYPE html><html><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'>
+<title>H E K A</title>
+<style>
+body{margin:0;font-family:Georgia,serif;background:linear-gradient(#0f0b08,#20150b);color:#f4e6b2}
+header{padding:60px 20px;text-align:center;background:url('OIL1.jpg') center/cover}
+header h1{font-size:3em;background:rgba(0,0,0,.55);display:inline-block;padding:.3em .7em;border:2px solid #d4af37}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px;padding:30px}
+.card{background:#24170d;border:2px solid #c9a227;border-radius:14px;padding:16px;box-shadow:0 0 18px rgba(212,175,55,.25)}
+img{width:100%;border-radius:10px}.price{font-size:1.4em;color:#ffd86b}
+a.btn{display:block;text-align:center;background:#d4af37;color:#1b1207;padding:12px;margin-top:10px;text-decoration:none;font-weight:bold;border-radius:8px}
+.slider{overflow:hidden}.slides{display:flex;transition:.4s}.slides img{min-width:100%}
+button{background:#d4af37;border:0;padding:8px 14px;margin:6px;border-radius:6px}
+footer{text-align:center;padding:30px;border-top:1px solid #d4af37}
+</style></head><body>
+<header><h1>Heka</h1><p> Spiritual & Esoteric Collection</p></header>
+<div class='grid'>
+<div class='card'><img src='PIC1.jpeg'><h2>Protection & Intuition Oil</h2><p>Lavender Essential Oil • Base Oil • Rosemary Herb</p><div class='price'>₹250</div><a class='btn' href='https://instagram.com/waterpriest.in'>BUY NOW</a></div>
+<div class='card'><img src='PIC2.jpeg'><h2>Glamour & Obsession Oil</h2><p>Frankincense • Myrrh • Base Oil • Chamomile • Lavender • Rose • Jasmine</p><div class='price'>₹250</div><a class='btn' href='https://instagram.com/waterpriest.in'>BUY NOW</a></div>
+<div class='card'><div class='slider'><div class='slides' id='sl'><img src='PIC3.jpeg'><img src='PIC4.jpeg'></div></div><button onclick='m(-1)'>&lt;</button><button onclick='m(1)'>&gt;</button><h2>Crystal Pendants</h2><div class='price'>₹150</div><a class='btn' href='https://instagram.com/waterpriest.in'>BUY NOW</a></div>
+<div class='card'><img src='PIC5.jpeg'><h2>Money Bangle</h2><div class='price'>₹350</div><a class='btn' href='https://instagram.com/waterpriest.in'>BUY NOW</a></div>
+<div class='card'><img src='PIC6.jpeg'><h2>The Original Reiki Handbook</h2><p>Walter Lübeck</p><div class='price'>₹495</div><a class='btn' href='https://instagram.com/waterpriest.in'>BUY NOW</a></div>
+<div class='card'><img src='PIC7.jpeg'><h2>My Gita</h2><p>Devdutt Pattanaik</p><div class='price'>₹395</div><a class='btn' href='https://instagram.com/waterpriest.in'>BUY NOW</a></div>
+<div class='card'><img src='PIC8.jpeg'><h2>Original Magick</h2><p>Stephen E. Flowers</p><div class='price'>₹550</div><a class='btn' href='https://instagram.com/waterpriest.in'>BUY NOW</a></div>
+<div class='card'><img src='PIC9.jpeg'><h2>The Complete Reiki Handbook</h2><p>Walter Lübeck</p><div class='price'>₹275</div><a class='btn' href='https://instagram.com/waterpriest.in'>BUY NOW</a></div>
+</div><footer>𓆣 Heka Store • Follow @waterpriest.in</footer>
+<script>let i=0;function m(d){i=(i+d+2)%2;sl.style.transform='translateX('+-100*i+'%)';}</script>
+</body></html>
